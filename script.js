@@ -163,7 +163,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/FAW6YD2QJL'
   }
 
   // ===== calculator =====
-  const PRICE = { a: 200, b: 300, c: 2200, d: 450, e: 2700, f: 1000, g: 1800, h: 2000 };
+  const PRICE = { a: 200, b: 350, c: 2200, d: 450, e: 2700, f: 1000, g: 1800, h: 2000 };
   const calcForm = $('#calcForm');
   let lastCalc = '';
   let shown = 0;
